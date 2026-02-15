@@ -1,6 +1,6 @@
 using System.Data.Common;
 
-namespace Appointments.Infrastructure.Common.Interfaces;
+namespace Identity.Service.Api.Helper.Interfaces;
 
 /// <summary>
 /// Provider for sql connection
@@ -10,7 +10,6 @@ public interface ISqlConnectionProvider
     /// <summary>
     /// Creates a new connection to database
     /// </summary>
-    /// <param name="connectionString"></param>
     /// <returns></returns>
-    Task<DbConnection> GetConnection(string connectionString); 
+    Task<DbConnection> GetConnection(); 
 }

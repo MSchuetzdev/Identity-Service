@@ -2,6 +2,8 @@
 Microsoft Visual Studio Solution File, Format Version 12.00
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Identity.Service.Api", "Identity.Service.Api\Identity.Service.Api.csproj", "{82244296-A57C-4D62-B954-CD801CDF99C5}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Identity.Service.Database", "Identity.Service.Database\Identity.Service.Database.csproj", "{6FB8C430-B830-484B-89C6-6EA17DEAC238}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -12,5 +14,9 @@ Global
 		{82244296-A57C-4D62-B954-CD801CDF99C5}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{82244296-A57C-4D62-B954-CD801CDF99C5}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{82244296-A57C-4D62-B954-CD801CDF99C5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6FB8C430-B830-484B-89C6-6EA17DEAC238}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6FB8C430-B830-484B-89C6-6EA17DEAC238}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6FB8C430-B830-484B-89C6-6EA17DEAC238}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6FB8C430-B830-484B-89C6-6EA17DEAC238}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal
