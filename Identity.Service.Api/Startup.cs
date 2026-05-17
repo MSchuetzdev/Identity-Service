@@ -1,38 +1,22 @@
-using System;
 using Identity.Service.Application;
-using Identity.Service.Application.Common.Interfaces.Persistence;
-using Identity.Service.Infrastructure.Common.Interfaces;
-using Identity.Service.Infrastructure.Persistence;
-using Identity.Service.Infrastructure.Persistence.Person;
-using Microsoft.AspNetCore.Builder;
-using Microsoft.AspNetCore.Hosting;
-using Microsoft.Extensions.DependencyInjection;
-using Microsoft.Extensions.Hosting;
+using Identity.Service.Infrastructure;
 using Microsoft.OpenApi;
 
 namespace Identity.Service.Api;
 
-public class Startup()
+public class Startup(IConfiguration configuration)
 {
     public void ConfigureServices(IServiceCollection services)
     {
         // Add controllers
         services.AddControllers();
 
-        // Add helpers
-        services.AddSingleton<ISqlConnectionProvider, SqlConnectionProvider>();
-
-        // Add Repositories
-        services.AddSingleton<IPersonsRepository, PersonsRepository>();
-        
         // Add DDD 
         services.AddApplication();
+        services.AddInfrastructure(configuration);
 
-        services.AddMediator(cfg =>
-        {
-            cfg.RegisterServicesFromAssemblyContaining<Startup>();
-        });
-        
+        services.AddMediator(cfg => { cfg.RegisterServicesFromAssemblyContaining<Startup>(); });
+
         // Configure Cors settings
         services.AddCors(x =>
         {

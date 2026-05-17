@@ -82,7 +82,7 @@ public class ApplicationFactory
         client.DefaultRequestHeaders.Authorization = new AuthenticationHeaderValue("Bearer", Guid.NewGuid().ToString());
         return client;
     }
-
+    
     public void Dispose()
     {
         _scope?.Dispose();
