@@ -4,6 +4,18 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Identity.Service.Api", "Ide
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Identity.Service.Database", "Identity.Service.Database\Identity.Service.Database.csproj", "{6FB8C430-B830-484B-89C6-6EA17DEAC238}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Identity.Service.Application", "Identity.Service.Application\Identity.Service.Application.csproj", "{984C0EDF-8429-45E7-9500-AE49ECF31477}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Identity.Service.Infrastructure", "Identity.Service.Infrastructure\Identity.Service.Infrastructure.csproj", "{7BB191FD-25C8-4969-81F1-C781C63EE97E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Identity.Service.Domain", "Identity.Service.Domain\Identity.Service.Domain.csproj", "{C4427AFE-AF87-45F8-9D2E-1E988FA2C6F0}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{8E9DA0B4-FBB0-4B30-80E2-31E0446079AD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Identity.Service.UnitTests", "Identity.Service.UnitTests\Identity.Service.UnitTests.csproj", "{40296C1E-5403-4118-A0DF-2EA076FE2946}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Identity.Service.IntegrationTests", "Identity.Service.IntegrationTests\Identity.Service.IntegrationTests.csproj", "{2FF83482-6EB6-4F7B-8F7B-634984143530}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -18,5 +30,34 @@ Global
 		{6FB8C430-B830-484B-89C6-6EA17DEAC238}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{6FB8C430-B830-484B-89C6-6EA17DEAC238}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{6FB8C430-B830-484B-89C6-6EA17DEAC238}.Release|Any CPU.Build.0 = Release|Any CPU
+		{984C0EDF-8429-45E7-9500-AE49ECF31477}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{984C0EDF-8429-45E7-9500-AE49ECF31477}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{984C0EDF-8429-45E7-9500-AE49ECF31477}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{984C0EDF-8429-45E7-9500-AE49ECF31477}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7BB191FD-25C8-4969-81F1-C781C63EE97E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7BB191FD-25C8-4969-81F1-C781C63EE97E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7BB191FD-25C8-4969-81F1-C781C63EE97E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7BB191FD-25C8-4969-81F1-C781C63EE97E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C4427AFE-AF87-45F8-9D2E-1E988FA2C6F0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C4427AFE-AF87-45F8-9D2E-1E988FA2C6F0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C4427AFE-AF87-45F8-9D2E-1E988FA2C6F0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C4427AFE-AF87-45F8-9D2E-1E988FA2C6F0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{40296C1E-5403-4118-A0DF-2EA076FE2946}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{40296C1E-5403-4118-A0DF-2EA076FE2946}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{40296C1E-5403-4118-A0DF-2EA076FE2946}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{40296C1E-5403-4118-A0DF-2EA076FE2946}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2FF83482-6EB6-4F7B-8F7B-634984143530}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2FF83482-6EB6-4F7B-8F7B-634984143530}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2FF83482-6EB6-4F7B-8F7B-634984143530}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2FF83482-6EB6-4F7B-8F7B-634984143530}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{82244296-A57C-4D62-B954-CD801CDF99C5} = {8E9DA0B4-FBB0-4B30-80E2-31E0446079AD}
+		{984C0EDF-8429-45E7-9500-AE49ECF31477} = {8E9DA0B4-FBB0-4B30-80E2-31E0446079AD}
+		{6FB8C430-B830-484B-89C6-6EA17DEAC238} = {8E9DA0B4-FBB0-4B30-80E2-31E0446079AD}
+		{C4427AFE-AF87-45F8-9D2E-1E988FA2C6F0} = {8E9DA0B4-FBB0-4B30-80E2-31E0446079AD}
+		{7BB191FD-25C8-4969-81F1-C781C63EE97E} = {8E9DA0B4-FBB0-4B30-80E2-31E0446079AD}
+		{2FF83482-6EB6-4F7B-8F7B-634984143530} = {8E9DA0B4-FBB0-4B30-80E2-31E0446079AD}
+		{40296C1E-5403-4118-A0DF-2EA076FE2946} = {8E9DA0B4-FBB0-4B30-80E2-31E0446079AD}
 	EndGlobalSection
 EndGlobal

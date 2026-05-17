@@ -29,7 +29,7 @@ class Prograam
             .ConfigureRunner(rb => rb
                 .AddPostgres()
                 .WithGlobalConnectionString(
-                    "Host=localhost; Port=5432; Database=postgres; Username=user; Password=test")
+                    "Host=localhost; Port=5432; Database=identity; Username=user; Password=test")
                 .ScanIn(typeof(M001InitialMigration).Assembly).For.Migrations())
             .AddLogging(lb => lb.AddFluentMigratorConsole())
           

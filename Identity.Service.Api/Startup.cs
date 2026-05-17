@@ -1,9 +1,8 @@
-using Identity.Service.Api.Handlers;
-using Identity.Service.Api.Handlers.Interfaces;
-using Identity.Service.Api.Helper;
 using Identity.Service.Api.Helper.Interfaces;
-using Identity.Service.Api.Repositories;
-using Identity.Service.Api.Repositories.Interfaces;
+using Identity.Service.Application;
+using Identity.Service.Application.Common.Interfaces.Persistence;
+using Identity.Service.Infrastructure.Persistence;
+using Identity.Service.Infrastructure.Persistence.Person;
 using Microsoft.OpenApi;
 
 namespace Identity.Service.Api;
@@ -18,12 +17,17 @@ public class Startup()
         // Add helpers
         services.AddSingleton<ISqlConnectionProvider, SqlConnectionProvider>();
 
-        // Add Handlers
-        services.AddSingleton<IPersonsHandler, PersonsHandler>();
-
         // Add Repositories
         services.AddSingleton<IPersonsRepository, PersonsRepository>();
+        
+        // Add DDD 
+        services.AddApplication();
 
+        services.AddMediator(cfg =>
+        {
+            cfg.RegisterServicesFromAssemblyContaining<Startup>();
+        });
+        
         // Configure Cors settings
         services.AddCors(x =>
         {
@@ -41,7 +45,7 @@ public class Startup()
         {
             c.SwaggerDoc("v1", new OpenApiInfo
             {
-                Title = "Appointments.Api",
+                Title = "Identity.Api",
                 Version = "v1"
             });
         });
@@ -57,7 +61,6 @@ public class Startup()
             app.UseDeveloperExceptionPage();
             app.UseSwagger();
             app.UseSwaggerUI(c => c.SwaggerEndpoint("/swagger/v1/swagger.json", "v1"));
-            
         }
 
         app.UseEndpoints(endpoints => { endpoints.MapControllers(); });

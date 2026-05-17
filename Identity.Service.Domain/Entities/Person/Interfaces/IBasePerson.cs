@@ -1,4 +1,4 @@
-namespace Identity.Service.Api.Models.Person.Interfaces;
+namespace Identity.Service.Domain.Entities.Person.Interfaces;
 
 /// <summary>
 /// Represents a base person interface

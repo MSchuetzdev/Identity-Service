@@ -1,6 +1,6 @@
-using Identity.Service.Api.Models.Person.Interfaces;
+using Identity.Service.Domain.Entities.Person.Interfaces;
 
-namespace Identity.Service.Api.Models.Person;
+namespace Identity.Service.Domain.Entities.Person;
 
 /// <summary>
 /// Represents a Person

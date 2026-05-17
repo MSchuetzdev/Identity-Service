@@ -1,8 +1,10 @@
 using System.Data.Common;
 using Identity.Service.Api.Helper.Interfaces;
 using Npgsql;
+using Microsoft.Extensions.Configuration;
 
-namespace Identity.Service.Api.Helper;
+
+namespace Identity.Service.Infrastructure.Persistence;
 
 /// <inheritdoc/>>
 public class SqlConnectionProvider(IConfiguration configuration) : ISqlConnectionProvider
