@@ -1,4 +1,7 @@
+using System;
+using System.Threading.Tasks;
 using Identity.Service.Application.Queries.Persons;
+using NUnit.Framework;
 using NUnit.Framework.Legacy;
 
 namespace Identity.Service.IntegrationTests.Persons.Query;

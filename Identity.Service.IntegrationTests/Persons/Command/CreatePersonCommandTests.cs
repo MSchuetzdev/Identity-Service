@@ -1,4 +1,6 @@
+using System.Threading.Tasks;
 using Identity.Service.Application.Commands.Persons;
+using NUnit.Framework;
 using NUnit.Framework.Legacy;
 
 namespace Identity.Service.IntegrationTests.Persons.Command;

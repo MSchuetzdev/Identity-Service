@@ -1,3 +1,4 @@
+using System;
 using Identity.Service.Domain.Entities.Person.Interfaces;
 
 namespace Identity.Service.Domain.Entities.Person;

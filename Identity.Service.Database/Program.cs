@@ -1,4 +1,5 @@
-﻿using FluentMigrator.Runner;
+﻿using System;
+using FluentMigrator.Runner;
 using Identity.Service.Database.Migrations;
 using Microsoft.Extensions.DependencyInjection;
 

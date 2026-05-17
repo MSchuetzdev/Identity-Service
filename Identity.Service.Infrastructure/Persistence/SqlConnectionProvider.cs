@@ -1,5 +1,7 @@
+using System;
 using System.Data.Common;
-using Identity.Service.Api.Helper.Interfaces;
+using System.Threading.Tasks;
+using Identity.Service.Infrastructure.Common.Interfaces;
 using Npgsql;
 using Microsoft.Extensions.Configuration;
 

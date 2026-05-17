@@ -1,3 +1,6 @@
+using System;
+using System.Collections.Generic;
+using System.Threading.Tasks;
 using Identity.Service.Application.Commands;
 using Identity.Service.Application.Commands.Persons;
 using Identity.Service.Domain.Entities.Person;

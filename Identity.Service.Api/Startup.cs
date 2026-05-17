@@ -1,8 +1,13 @@
-using Identity.Service.Api.Helper.Interfaces;
+using System;
 using Identity.Service.Application;
 using Identity.Service.Application.Common.Interfaces.Persistence;
+using Identity.Service.Infrastructure.Common.Interfaces;
 using Identity.Service.Infrastructure.Persistence;
 using Identity.Service.Infrastructure.Persistence.Person;
+using Microsoft.AspNetCore.Builder;
+using Microsoft.AspNetCore.Hosting;
+using Microsoft.Extensions.DependencyInjection;
+using Microsoft.Extensions.Hosting;
 using Microsoft.OpenApi;
 
 namespace Identity.Service.Api;

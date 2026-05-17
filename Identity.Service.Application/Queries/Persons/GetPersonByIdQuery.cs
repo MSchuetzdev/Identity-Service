@@ -1,3 +1,6 @@
+using System;
+using System.Threading;
+using System.Threading.Tasks;
 using Identity.Service.Application.Common.Interfaces.Persistence;
 using Identity.Service.Domain.Entities.Person;
 using TimeWarp.Mediator;
@@ -5,7 +8,7 @@ using TimeWarp.Mediator;
 namespace Identity.Service.Application.Queries.Persons;
 
 /// <summary>
-/// Query to retrieves a person by its id
+/// 
 /// </summary>
 public class GetPersonByIdQuery : IRequest<Person>
 {

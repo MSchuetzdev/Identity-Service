@@ -1,6 +1,7 @@
 using System.Data.Common;
+using System.Threading.Tasks;
 
-namespace Identity.Service.Api.Helper.Interfaces;
+namespace Identity.Service.Infrastructure.Common.Interfaces;
 
 /// <summary>
 /// Provider for sql connection
